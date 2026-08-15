@@ -41,7 +41,7 @@ Quick check: `node -v` should report v22.x or newer.
 ## Getting Started
 
 ```bash
-git clone https://github.com/harryho/react-crm.git
+git clone https://github.com/vprerna330-arch/MyProjec2
 cd react-crm
 yarn install
 
